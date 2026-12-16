@@ -53,6 +53,7 @@ h2 { margin-block: 0 0.5rem; font-size: 1.35rem; }
 section { margin-block: 1.75rem; }
 
 section p { margin: 0; }
+section p + p { margin-top: 0.8rem; }
 
 .contact {
   background: var(--surface);
